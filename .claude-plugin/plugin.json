@@ -1,8 +1,10 @@
 {
   "name": "night-circuit",
-  "version": "1.2.0",
-  "description": "A neon night-city HUD frame behind the chat in the Claude desktop app: red and yellow rails, corner brackets, running lights and a slow scan line.",
-  "author": { "name": "wahnahbe" },
+  "version": "1.3.0",
+  "description": "A city at night for the Claude desktop app: near-black panels, a hazard-yellow accent, and a skyline with pulsing lights at both sides of the conversation.",
+  "author": {
+    "name": "wahnahbe"
+  },
   "license": "MIT",
   "repository": "https://github.com/wahnahbe/night-circuit"
 }
