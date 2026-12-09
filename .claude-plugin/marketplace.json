@@ -1,12 +1,14 @@
 {
   "name": "night-circuit",
-  "owner": { "name": "wahnahbe" },
+  "owner": {
+    "name": "wahnahbe"
+  },
   "description": "Night Circuit, a neon night-city theme for the Claude desktop app.",
   "plugins": [
     {
       "name": "night-circuit",
       "source": "./",
-      "description": "A neon night-city HUD frame behind the chat in the Claude desktop app: red and yellow rails, corner brackets, running lights and a slow scan line."
+      "description": "A city at night for the Claude desktop app: near-black panels, a hazard-yellow accent, and a skyline with pulsing lights at both sides of the conversation."
     }
   ]
 }
